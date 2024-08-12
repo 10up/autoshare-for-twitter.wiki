@@ -37,9 +37,48 @@ The plugin should be installed and activated without any error or trouble.
 * After saving settings, you will see the option to connect your X/Twitter account.
 Enter API Key and API Key Secret which we copy in step - 2
 
+
+**Expected Result:**
+
+The connection between the website and X/Twitter should be established successfully, allowing further interactions (e.g., auto-posting).
+
+
 <details>
   <summary>Screenshot</summary>
 
 ![image](https://github.com/user-attachments/assets/c7872226-9ee6-4d43-a643-860b37a1957e)
 
 </details>
+
+---
+
+### Enable Autopost for 
+1. All content types
+2. Selected content types only (Post / Page)
+
+**Test steps:**
+
+1. Goto Wp-admin > Settings > Autopost for X/Twitter Settings
+2. Select All content types or Selected content types only
+3. Goto Page or post and create and new post or page
+4. Publish 
+
+**Expected Result:**
+
+1. Check the Twitter, Post should be tweeted
+
+---
+
+### Enable by default
+
+**Test steps:**
+
+1. Goto Wp-admin > Settings > Autopost for X/Twitter Settings
+2. Enable > Enable Autopost by default when publishing content 
+3. Save setting
+
+**Expected Result:**
+
+Once saved, new content published on the site should have the Autopost option enabled by default.
+
+
