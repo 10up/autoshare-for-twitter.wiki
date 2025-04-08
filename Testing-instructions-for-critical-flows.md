@@ -25,12 +25,12 @@ The plugin should be installed and activated without any error or trouble.
 * Click on Projects & Apps on the left navigation menu.
 * Find the App and click it to show the Settings page for the App.
 * Click "Setup" under User authentication settings to setup Authentication.
-* Enable OAuth 1.0a and Set App permissions to Read and write.
-* Set the Website URL to your website URL (https://osp.local)
-* Set the Callback URLs fields to your website URL (https://osp.local/wp-admin/admin-post.php?action=authoshare_authorize_callback) and click Save.
+* Enable `OAuth 1.0a` and Set App permissions to **Read and write**.
+* Set the `Website URL` to your website URL `(https://osp.local)`
+* Set the `Callback URLs` fields to your website URL (https://osp.local/wp-admin/admin-post.php?action=authoshare_authorize_callback) and click Save.
 * Switch from the "Settings" tab to the "Keys and tokens" tab.
-* Click on the Generate/Regenerate button in the Consumer Keys section.
-* Copy the API Key and API Key Secret values and paste them below.
+* Click on the `Generate/Regenerate` button in the `Consumer Keys` section.
+* Copy the `API Key` and `API Key Secret` values and paste them below.
 * Save setting
 
 **3. Connect your X/Twitter account**
