@@ -14,13 +14,13 @@ The plugin should be installed and activated without any error or trouble.
 ### X/Twitter connection settings
 
 **Test steps:**
-1. [Sign up for a X/Twitter developer account](https://developer.twitter.com/en/portal/petition/essential/basic-info)
+**1. [Sign up for a X/Twitter developer account](https://developer.twitter.com/en/portal/petition/essential/basic-info)**
 *  Click on "Sign up for Free Account" button to proceed with free access.
 *  Fill out the Describe all of your use cases of X's data and API field. (You can find an example response in Wp-admin>Settings>Auto post for X/Twitter).
 * Click on "Submit" button, it will redirect you to Developer portal.
 
 
-2. Configure access to your X/Twitter app access tokens
+**2. Configure access to your X/Twitter app access tokens**
 * Go to the [X/Twitter developer portal](https://developer.twitter.com/en/portal/dashboard)
 * Click on Projects & Apps on the left navigation menu.
 * Find the App and click it to show the Settings page for the App.
@@ -33,9 +33,9 @@ The plugin should be installed and activated without any error or trouble.
 * Copy the API Key and API Key Secret values and paste them below.
 * Save setting
 
-3. Connect your X/Twitter account
+**3. Connect your X/Twitter account**
 * After saving settings, you will see the option to connect your X/Twitter account.
-Enter API Key and API Key Secret which we copy in step - 2
+* Click the `Connect X/Twitter account` button and follow the instructions provided there to connect your X/Twitter account with this site.
 
 
 **Expected Result:**
